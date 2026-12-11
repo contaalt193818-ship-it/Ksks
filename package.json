@@ -1,0 +1,13 @@
+{
+  "name": "cherry-trades",
+  "version": "1.0.0",
+  "description": "Marketplace de jogos Cherry Trades — com pagamento protegido (escrow), login Google e painéis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning test/smoke.js"
+  },
+  "engines": { "node": ">=22.5" },
+  "license": "UNLICENSED",
+  "private": true
+}
